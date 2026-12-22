@@ -1,7 +1,6 @@
+# My Project
 
-# Project Title
-
-- My project
+- My project is based on agile model
 
 ## Authors
 
