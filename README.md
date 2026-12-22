@@ -1,2 +1,21 @@
-# my-project
-my project based on agile model
+
+# Project Title
+
+- My project
+
+## Authors
+
+- [Aishwarya Khopade](https://github.com/Aishwarya-os/my-project)
+- [ Kashish Shahu](https://github.com/Kashish155/My-Project)
+
+
+## 🛠 Skills
+- Github
+- Jira Skills
+
+
+## 🚀 About Me
+- My name is Aishwarya Khopade 
+- I study in Sarhad College 
+- My course is Bsc.CS
+
